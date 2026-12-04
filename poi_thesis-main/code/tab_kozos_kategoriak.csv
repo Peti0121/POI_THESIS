@@ -1,0 +1,29 @@
+Referencia Kategória (Cél),Foursquare,Google,OSM,Hasonlósági Pontszám
+acupuncture clinic,acupuncture clinic | alternative medicine clinic | healthcare clinic | hospital | maternity clinic | physical therapy clinic,hospital or clinic,clinic | hospital,100.00
+amusement park,amusement park | park | port | racquet sports | snow sports | sports and recreation | sports club | trailer park | water park | water sports,amusement park | park,park | sport | sports | water,98.33
+aquarium,aquarium,aquarium,aquarium,N/A
+art,art gallery | art restoration service | art studio | design studio | film studio | gift store | gym and studio | public art | recording studio,art gallery,art | art;gift | gallery | gift | studio,100.00
+automotive retail,automotive retail | computers and electronics retail | fashion retail | food and beverage retail | retail | sporting goods retail,electronics store,"battery, electronics | electronics",100.00
+bakery,bakery,bakery,bakery,N/A
+bar,bar | juice bar,bar,bar,100.00
+beauty,health and beauty service | health and medicine | mental health service,beauty salon | other health,beauty | health,100.00
+bike rental,bike rental | boat launch | boat or ferry | boat rental | cable car | computer repair service | rental service | repair service | shoe repair service,car dealer | car rental | car repair | car wash,boat | boat_rental | car | car_rental | car_repair | car_wash | computer | mobility_scooter;repair | rental | repair,97.76
+cafe,"cafe, coffee, and tea house | gaming cafe | internet cafe | vr cafe",cafe,cafe | coffee | tea,100.00
+casino,casino,casino,casino,N/A
+construction,construction | construction supplies store | pet service | pet supplies store,construction contractor | pet store or service,pet,98.29
+convenience,convenience store | lottery retailer,convenience store,convenience | convenience;lottery | lottery | pottery | pub | pub;lottery,98.00
+copyshop,laundry service,laundry,copyshop | laundry | laundry;copyshop,100.00
+dentist,dentist,dentist,dentist | dentistry,88.00
+department store,department store,department store,department_store,94.00
+furniture,furniture and home store,furniture store,furniture,100.00
+hardware,hardware store,hardware store,hardware,100.00
+hostel,lodging,hotel and lodging,hostel | hotel,97.00
+insurance,insurance agency,insurance agency,insurance,100.00
+library,library,library,library,N/A
+local government office,office | office supply store,local government office | post office,office,100.00
+locksmith,locksmith,locksmith,locksmith,N/A
+mall,shopping mall,shopping mall,mall,100.00
+museum,museum,museum,museum,N/A
+parking,parking,parking,parking,N/A
+pharmacy,pharmacy,pharmacy,pharmacy,N/A
+restaurant,restaurant,restaurant,restaurant,N/A

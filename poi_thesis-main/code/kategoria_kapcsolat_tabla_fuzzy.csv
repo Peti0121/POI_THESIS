@@ -1,0 +1,629 @@
+Referencia Kategória (Cél),Foursquare,Google,OSM,Hasonlósági Pontszám
+bike rental,bike rental | boat launch | boat or ferry | boat rental | cable car | computer repair service | rental service | repair service | shoe repair service,car dealer | car rental | car repair | car wash,boat | boat_rental | car | car_rental | car_repair | car_wash | computer | mobility_scooter;repair | rental | repair,97.76
+art,art gallery | art restoration service | art studio | design studio | film studio | gift store | gym and studio | public art | recording studio,art gallery,art | art;gift | gallery | gift | studio,100.00
+amusement park,amusement park | park | port | racquet sports | snow sports | sports and recreation | sports club | trailer park | water park | water sports,amusement park | park,park | sport | sports | water,98.33
+automotive retail,automotive retail | computers and electronics retail | fashion retail | food and beverage retail | retail | sporting goods retail,electronics store,"battery, electronics | electronics",100.00
+entertainment event,entertainment event | entertainment service | event | event service | event space | other event | outdoor event space | outdoor supply store,N/A,outdoor,98.33
+acupuncture clinic,acupuncture clinic | alternative medicine clinic | healthcare clinic | hospital | maternity clinic | physical therapy clinic,hospital or clinic,clinic | hospital,100.00
+convenience,convenience store | lottery retailer,convenience store,convenience | convenience;lottery | lottery | pottery | pub | pub;lottery,98.00
+beauty,health and beauty service | health and medicine | mental health service,beauty salon | other health,beauty | health,100.00
+cafe,"cafe, coffee, and tea house | gaming cafe | internet cafe | vr cafe",cafe,cafe | coffee | tea,100.00
+construction,construction | construction supplies store | pet service | pet supplies store,construction contractor | pet store or service,pet,98.29
+botanical garden,botanical garden | garden | garden center | sculpture garden,N/A,garden,100.00
+copyshop,laundry service,laundry,copyshop | laundry | laundry;copyshop,100.00
+go kart track,go kart track | race track | running and track,N/A,track,100.00
+hostel,lodging,hotel and lodging,hostel | hotel,97.00
+local government office,office | office supply store,local government office | post office,office,100.00
+model,N/A,N/A,model | model;robot | model;toys | toys,100.00
+shipping,"shipping, freight, and material transportation service | translation service | transportation service",N/A,shipping,96.00
+warehouse,warehouse | warehouse or wholesale store | wholesaler,N/A,wholesale,98.33
+animal shelter,animal shelter,N/A,animal_shelter | shelter,96.50
+baby store,baby store | hobby store,N/A,hobby,93.00
+book store,bookstore | comic book store,book store,N/A,97.50
+country dance club,country dance club | dance hall,N/A,dance,100.00
+doors,N/A,N/A,doors | doors;glaziery | glaziery,100.00
+electrical,electrical equipment supplier,N/A,electrical | electrician,93.00
+flea market,flea market | market | night market,N/A,N/A,100.00
+furniture,furniture and home store,furniture store,furniture,100.00
+grocery,N/A,grocery or supermarket,grocery | supermarket,100.00
+leather,leather goods store | leather supplier,N/A,leather,100.00
+massage,N/A,spa & massage,massage | spa,100.00
+paint,N/A,N/A,paint | trade | trade;paint,100.00
+party,party center | party supply store,N/A,party,100.00
+pedestrian plaza,pedestrian plaza | plaza | shopping plaza,N/A,N/A,100.00
+radio station,radio station | train,train station,N/A,92.50
+safety,security and safety,N/A,safety | security,100.00
+vending_machine,N/A,N/A,vending_machine | waste_basket | waste_basket;vending_machine,100.00
+acting_school,N/A,N/A,acting_school | dancing_school,89.00
+baggage locker,baggage locker,N/A,locker,100.00
+bank,blood bank,N/A,bank,100.00
+bar,bar | juice bar,bar,bar,100.00
+baseball,baseball | basketball,N/A,N/A,89.00
+beach,beach | nudist beach,N/A,N/A,100.00
+bicycle,N/A,bicycle store,bicycle,100.00
+bus station,N/A,bus station,bus_station,91.00
+canal,canal | canal lock,N/A,N/A,100.00
+chemicals and gasses manufacturer,chemicals and gasses manufacturer | manufacturer,N/A,N/A,100.00
+convention,convention | convention center,N/A,N/A,100.00
+cosmetics,cosmetics store,N/A,cosmetics,100.00
+dentist,dentist,dentist,dentist | dentistry,88.00
+department store,department store,department store,department_store,94.00
+doctor,N/A,doctor,doctors,92.00
+dojo,martial arts dojo,N/A,dojo,100.00
+equestrian,equestrian facility,N/A,equestrian,100.00
+feather_cleaning,N/A,N/A,feather_cleaning | water_cleaning,87.00
+field,field | paintball field,N/A,N/A,100.00
+fishing,fishing area,N/A,fishing,100.00
+food truck,food truck,N/A,truck,100.00
+fountain,fountain | mountain,N/A,fountain,88.00
+fuel,fuel station,N/A,fuel,100.00
+gas,N/A,gas station,gas,100.00
+golf,golf | mini golf course,N/A,N/A,100.00
+harbor or marina,harbor or marina,N/A,marina,100.00
+hardware,hardware store,hardware store,hardware,100.00
+information,tourist information and service,N/A,information,100.00
+insurance,insurance agency,insurance agency,insurance,100.00
+jewelry,N/A,jewelry store,jewelry,100.00
+kick-scooter_parking,N/A,N/A,kick-scooter_parking | scooter_parking,100.00
+laboratory,laboratory | research laboratory,N/A,N/A,100.00
+mall,shopping mall,shopping mall,mall,100.00
+medical_supply,N/A,N/A,medical_supply | medical_supply;orthopedics,100.00
+music,music store,N/A,music,100.00
+nature preserve,nature preserve,N/A,nature_reserve,90.00
+recycling,recycling facility,N/A,recycling,100.00
+stable,stable,N/A,table,91.00
+stationery,stationery store,N/A,stationery,100.00
+storage,storage facility,storage,N/A,100.00
+surf,surf spot,N/A,surf,100.00
+telecommunication,telecommunication service,N/A,telecommunication,100.00
+ticket,ticket seller,N/A,ticket,100.00
+tobacco,tobacco store,N/A,tobacco,100.00
+veterinary,N/A,veterinary care,veterinary,100.00
+video,video store,N/A,video,100.00
+accessories,N/A,N/A,accessories,N/A
+accounting,N/A,accounting,N/A,N/A
+addiction treatment center,addiction treatment center,N/A,N/A,N/A
+adult store,adult store,N/A,N/A,N/A
+advertising agency,advertising agency,N/A,N/A,N/A
+agrarian,N/A,N/A,agrarian,N/A
+agriculture and forestry service,agriculture and forestry service,N/A,N/A,N/A
+airport,N/A,airport,N/A,N/A
+alcohol,N/A,N/A,alcohol,N/A
+alpine_hut,N/A,N/A,alpine_hut,N/A
+amusement_arcade,N/A,N/A,amusement_arcade,N/A
+animal_boarding,N/A,N/A,animal_boarding,N/A
+animal_training,N/A,N/A,animal_training,N/A
+antique store,antique store,N/A,N/A,N/A
+antiques,N/A,N/A,antiques,N/A
+apartment,N/A,N/A,apartment,N/A
+appliance,N/A,N/A,appliance,N/A
+aquarium,aquarium,aquarium,aquarium,N/A
+arcade,arcade,N/A,N/A,N/A
+architecture firm,architecture firm,N/A,N/A,N/A
+archive,N/A,N/A,archive,N/A
+art_school,N/A,N/A,art_school,N/A
+arts and crafts store,arts and crafts store,N/A,N/A,N/A
+arts and entertainment,arts and entertainment,N/A,N/A,N/A
+arts_centre,N/A,N/A,arts_centre,N/A
+artwork,N/A,N/A,artwork,N/A
+assisted living,assisted living,N/A,N/A,N/A
+astronomical_observatory,N/A,N/A,astronomical_observatory,N/A
+atm,N/A,atm,atm,N/A
+attraction,N/A,N/A,attraction,N/A
+auction house,auction house,N/A,N/A,N/A
+audiovisual service,audiovisual service,N/A,N/A,N/A
+auditorium,auditorium,N/A,N/A,N/A
+automation and control system,automation and control system,N/A,N/A,N/A
+automotive service,automotive service,N/A,N/A,N/A
+axe_throwing,N/A,N/A,axe_throwing,N/A
+baby_goods,N/A,N/A,baby_goods,N/A
+bag,N/A,N/A,bag,N/A
+bagel shop,bagel shop,N/A,N/A,N/A
+bakery,bakery,bakery,bakery,N/A
+bandstand,N/A,N/A,bandstand,N/A
+bathing area,bathing area,N/A,N/A,N/A
+bathroom_furnishing,N/A,N/A,bathroom_furnishing,N/A
+bay,bay,N/A,N/A,N/A
+bbq,N/A,N/A,bbq,N/A
+beach_resort,N/A,N/A,beach_resort,N/A
+bed,N/A,N/A,bed,N/A
+bench,N/A,N/A,bench,N/A
+betting shop,betting shop,N/A,N/A,N/A
+beverages,N/A,N/A,beverages,N/A
+bicycle_parking,N/A,N/A,bicycle_parking,N/A
+bicycle_rental,N/A,N/A,bicycle_rental,N/A
+bicycle_repair_station,N/A,N/A,bicycle_repair_station,N/A
+bicycle_trailer_sharing,N/A,N/A,bicycle_trailer_sharing,N/A
+biergarten,N/A,N/A,biergarten,N/A
+big box store,big box store,N/A,N/A,N/A
+bike trail,bike trail,N/A,N/A,N/A
+binoculars,N/A,N/A,binoculars,N/A
+bird_bath,N/A,N/A,bird_bath,N/A
+bird_hide,N/A,N/A,bird_hide,N/A
+bleachers,N/A,N/A,bleachers,N/A
+board store,board store,N/A,N/A,N/A
+boat_storage,N/A,N/A,boat_storage,N/A
+bookmaker,N/A,N/A,bookmaker,N/A
+books,N/A,N/A,books,N/A
+border crossing,border crossing,N/A,N/A,N/A
+boutique,boutique,N/A,boutique,N/A
+bowling alley,bowling alley,bowling alley,N/A,N/A
+bowling_alley,N/A,N/A,bowling_alley,N/A
+breakfast spot,breakfast spot,N/A,N/A,N/A
+brewery,brewery,N/A,N/A,N/A
+bridge,bridge,N/A,N/A,N/A
+brothel,N/A,N/A,brothel,N/A
+brushes,N/A,N/A,brushes,N/A
+building_materials,N/A,N/A,building_materials,N/A
+bulb,N/A,N/A,bulb,N/A
+bureau_de_change,N/A,N/A,bureau_de_change,N/A
+business and professional services,business and professional services,N/A,N/A,N/A
+business center,business center,N/A,N/A,N/A
+business service,business service,N/A,N/A,N/A
+butcher,N/A,N/A,butcher,N/A
+cafeteria,cafeteria,N/A,N/A,N/A
+camera,N/A,N/A,camera,N/A
+camp_site,N/A,N/A,camp_site,N/A
+campground,campground,N/A,N/A,N/A
+candles,N/A,N/A,candles,N/A
+cannabis store,cannabis store,N/A,N/A,N/A
+car_parts,N/A,N/A,car_parts,N/A
+car_pooling,N/A,N/A,car_pooling,N/A
+car_sharing,N/A,N/A,car_sharing,N/A
+carpet,N/A,N/A,carpet,N/A
+cash_register,N/A,N/A,cash_register,N/A
+casino,casino,casino,casino,N/A
+castle,castle,N/A,N/A,N/A
+cave,cave,N/A,N/A,N/A
+cemetery,cemetery,cemetery,N/A,N/A
+chalet,N/A,N/A,chalet,N/A
+charging_station,N/A,N/A,charging_station,N/A
+charity,N/A,N/A,charity,N/A
+cheese,N/A,N/A,cheese,N/A
+chemist,N/A,N/A,chemist,N/A
+child care service,child care service,N/A,N/A,N/A
+childcare,N/A,N/A,childcare,N/A
+chiropractor,chiropractor,N/A,N/A,N/A
+chocolate,N/A,N/A,chocolate,N/A
+cinema,N/A,N/A,cinema,N/A
+circus,circus,N/A,N/A,N/A
+city hall,N/A,city hall,N/A,N/A
+cloakroom,N/A,N/A,cloakroom,N/A
+clock,N/A,N/A,clock,N/A
+clothes,N/A,N/A,clothes,N/A
+clothing store,N/A,clothing store,N/A,N/A
+collector,N/A,N/A,collector,N/A
+college,N/A,N/A,college,N/A
+comedy club,comedy club,N/A,N/A,N/A
+community and government,community and government,N/A,N/A,N/A
+community center,community center,N/A,N/A,N/A
+community_centre,N/A,N/A,community_centre,N/A
+compressed_air,N/A,N/A,compressed_air,N/A
+confectionery,N/A,N/A,confectionery,N/A
+conference,conference,N/A,N/A,N/A
+conference_centre,N/A,N/A,conference_centre,N/A
+cooking_school,N/A,N/A,cooking_school,N/A
+costume store,costume store,N/A,N/A,N/A
+courthouse,N/A,courthouse,courthouse,N/A
+coworking_space,N/A,N/A,coworking_space,N/A
+craft,N/A,N/A,craft,N/A
+creative service,creative service,N/A,N/A,N/A
+creperie,creperie,N/A,N/A,N/A
+cruise,cruise,N/A,N/A,N/A
+cultural center,cultural center,N/A,N/A,N/A
+curling ice,curling ice,N/A,N/A,N/A
+curtain,N/A,N/A,curtain,N/A
+dairy,N/A,N/A,dairy,N/A
+deli,N/A,N/A,deli,N/A
+dental_supplies,N/A,N/A,dental_supplies,N/A
+dentures,N/A,N/A,dentures,N/A
+dessert shop,dessert shop,N/A,N/A,N/A
+device_charging_station,N/A,N/A,device_charging_station,N/A
+dining and drinking,dining and drinking,N/A,N/A,N/A
+discount store,discount store,N/A,N/A,N/A
+distillery,distillery,N/A,N/A,N/A
+distribution center,distribution center,N/A,N/A,N/A
+dive spot,dive spot,N/A,N/A,N/A
+dog_grooming,N/A,N/A,dog_grooming,N/A
+dog_park,N/A,N/A,dog_park,N/A
+dog_parking,N/A,N/A,dog_parking,N/A
+dog_toilet,N/A,N/A,dog_toilet,N/A
+doityourself,N/A,N/A,doityourself,N/A
+donut shop,donut shop,N/A,N/A,N/A
+dormitory,N/A,N/A,dormitory,N/A
+dressing_room,N/A,N/A,dressing_room,N/A
+drinking_water,N/A,N/A,drinking_water,N/A
+driving_school,N/A,N/A,driving_school,N/A
+drugstore,drugstore,N/A,N/A,N/A
+dry_cleaning,N/A,N/A,dry_cleaning,N/A
+duty-free store,duty-free store,N/A,N/A,N/A
+education,education,N/A,N/A,N/A
+electric vehicle charging station,electric vehicle charging station,N/A,N/A,N/A
+embassy,N/A,embassy,N/A,N/A
+emergency service,emergency service,N/A,N/A,N/A
+employment agency,employment agency,N/A,N/A,N/A
+engineer,engineer,N/A,N/A,N/A
+entertainment agency,entertainment agency,N/A,N/A,N/A
+erotic,N/A,N/A,erotic,N/A
+escape room,escape room,N/A,N/A,N/A
+escape_game,N/A,N/A,escape_game,N/A
+escooter_rental,N/A,N/A,escooter_rental,N/A
+esoteric,N/A,N/A,esoteric,N/A
+estate_agent,N/A,N/A,estate_agent,N/A
+events_venue,N/A,N/A,events_venue,N/A
+exhibit,exhibit,N/A,N/A,N/A
+eyecare store,eyecare store,N/A,N/A,N/A
+fabric,N/A,N/A,fabric,N/A
+factory,factory,N/A,N/A,N/A
+fair,fair,N/A,N/A,N/A
+farm,farm,N/A,farm,N/A
+fashion_accessories,N/A,N/A,fashion_accessories,N/A
+fast_food,N/A,N/A,fast_food,N/A
+feeding_place,N/A,N/A,feeding_place,N/A
+ferry_terminal,N/A,N/A,ferry_terminal,N/A
+finance,N/A,finance,N/A,N/A
+financial service,financial service,N/A,N/A,N/A
+fire_station,N/A,N/A,fire_station,N/A
+firepit,N/A,N/A,firepit,N/A
+fireplace,N/A,N/A,fireplace,N/A
+fireworks store,fireworks store,N/A,N/A,N/A
+first_aid,N/A,N/A,first_aid,N/A
+fitness_centre,N/A,N/A,fitness_centre,N/A
+fitness_station,N/A,N/A,fitness_station,N/A
+flooring,N/A,N/A,flooring,N/A
+florist,N/A,florist,florist,N/A
+flower store,flower store,N/A,N/A,N/A
+food and beverage service,food and beverage service,N/A,N/A,N/A
+food court,food court,N/A,N/A,N/A
+food stand,food stand,N/A,N/A,N/A
+food_court,N/A,N/A,food_court,N/A
+food_sharing,N/A,N/A,food_sharing,N/A
+football,football,N/A,N/A,N/A
+forest,forest,N/A,N/A,N/A
+frame,N/A,N/A,frame,N/A
+framing store,framing store,N/A,N/A,N/A
+funeral home,funeral home,funeral home,N/A,N/A
+funeral_directors,N/A,N/A,funeral_directors,N/A
+game_feeding,N/A,N/A,game_feeding,N/A
+games,N/A,N/A,games,N/A
+garden_centre,N/A,N/A,garden_centre,N/A
+garden_furniture,N/A,N/A,garden_furniture,N/A
+gate,N/A,N/A,gate,N/A
+general,N/A,N/A,general,N/A
+general_store,N/A,N/A,general_store,N/A
+glassware,N/A,N/A,glassware,N/A
+golf_course,N/A,N/A,golf_course,N/A
+government building,government building,N/A,N/A,N/A
+greengrocer,N/A,N/A,greengrocer,N/A
+grit_bin,N/A,N/A,grit_bin,N/A
+guest_house,N/A,N/A,guest_house,N/A
+gun range,gun range,N/A,N/A,N/A
+gym & trainning,N/A,gym & trainning,N/A,N/A
+gymnastics,gymnastics,N/A,N/A,N/A
+hackerspace,N/A,N/A,hackerspace,N/A
+hairdresser,N/A,N/A,hairdresser,N/A
+hairdresser_supply,N/A,N/A,hairdresser_supply,N/A
+health_facility,N/A,N/A,health_facility,N/A
+health_food,N/A,N/A,health_food,N/A
+hearing_aids,N/A,N/A,hearing_aids,N/A
+herbalist,N/A,N/A,herbalist,N/A
+hifi,N/A,N/A,hifi,N/A
+hiking trail,hiking trail,N/A,N/A,N/A
+hill,hill,N/A,N/A,N/A
+historic and protected site,historic and protected site,N/A,N/A,N/A
+hockey,hockey,N/A,N/A,N/A
+home goods store,N/A,home goods store,N/A,N/A
+home improvement service,home improvement service,N/A,N/A,N/A
+hookah_lounge,N/A,N/A,hookah_lounge,N/A
+horse_riding,N/A,N/A,horse_riding,N/A
+hospice,hospice,N/A,N/A,N/A
+hot spring,hot spring,N/A,N/A,N/A
+household_linen,N/A,N/A,household_linen,N/A
+houseware,N/A,N/A,houseware,N/A
+housing development,housing development,N/A,N/A,N/A
+hunting,N/A,N/A,hunting,N/A
+hunting_stand,N/A,N/A,hunting_stand,N/A
+hvac,N/A,N/A,hvac,N/A
+ice_cream,N/A,N/A,ice_cream,N/A
+ice_rink,N/A,N/A,ice_rink,N/A
+import and export service,import and export service,N/A,N/A,N/A
+indoor play area,indoor play area,N/A,N/A,N/A
+indoor_play,N/A,N/A,indoor_play,N/A
+industrial equipment supplier,industrial equipment supplier,N/A,N/A,N/A
+industrial estate,industrial estate,N/A,N/A,N/A
+interactive_game,N/A,N/A,interactive_game,N/A
+interior_decoration,N/A,N/A,interior_decoration,N/A
+internet_cafe,N/A,N/A,internet_cafe,N/A
+island,island,N/A,N/A,N/A
+jumping_school,N/A,N/A,jumping_school,N/A
+karaoke_box,N/A,N/A,karaoke_box,N/A
+key_copy,N/A,N/A,key_copy,N/A
+kindergarten,N/A,N/A,kindergarten,N/A
+kiosk,N/A,N/A,kiosk,N/A
+kitchen,N/A,N/A,kitchen,N/A
+kitchenware,N/A,N/A,kitchenware,N/A
+knives,N/A,N/A,knives,N/A
+lake,lake,N/A,N/A,N/A
+landmarks and outdoors,landmarks and outdoors,N/A,N/A,N/A
+language_school,N/A,N/A,language_school,N/A
+laser tag center,laser tag center,N/A,N/A,N/A
+laundromat,laundromat,N/A,N/A,N/A
+lawyer,N/A,lawyer,N/A,N/A
+left_luggage,N/A,N/A,left_luggage,N/A
+legal service,legal service,N/A,N/A,N/A
+letter_box,N/A,N/A,letter_box,N/A
+library,library,library,library,N/A
+lighthouse,lighthouse,N/A,N/A,N/A
+lighting,N/A,N/A,lighting,N/A
+liquor store,N/A,liquor store,N/A,N/A
+loading_dock,N/A,N/A,loading_dock,N/A
+locksmith,locksmith,locksmith,locksmith,N/A
+logging service,logging service,N/A,N/A,N/A
+lounger,N/A,N/A,lounger,N/A
+lubricants,N/A,N/A,lubricants,N/A
+luggage store,luggage store,N/A,N/A,N/A
+luggage_locker,N/A,N/A,luggage_locker,N/A
+machine shop,machine shop,N/A,N/A,N/A
+magic,N/A,N/A,magic,N/A
+maps,N/A,N/A,maps,N/A
+marketplace,marketplace,N/A,marketplace,N/A
+maze,N/A,N/A,maze,N/A
+media agency,media agency,N/A,N/A,N/A
+medical center,medical center,N/A,N/A,N/A
+medical lab,medical lab,N/A,N/A,N/A
+medical supply store,medical supply store,N/A,N/A,N/A
+memorial site,memorial site,N/A,N/A,N/A
+metals supplier,metals supplier,N/A,N/A,N/A
+metro station,N/A,metro station,N/A,N/A
+military_surplus,N/A,N/A,military_surplus,N/A
+miniature_golf,N/A,N/A,miniature_golf,N/A
+miscellaneous store,miscellaneous store,N/A,N/A,N/A
+mist_spraying_cooler,N/A,N/A,mist_spraying_cooler,N/A
+mobile_phone,N/A,N/A,mobile_phone,N/A
+mobile_phone_accessories,N/A,N/A,mobile_phone_accessories,N/A
+mobility store,mobility store,N/A,N/A,N/A
+mobility_hub,N/A,N/A,mobility_hub,N/A
+monastery,N/A,N/A,monastery,N/A
+money_lender,N/A,N/A,money_lender,N/A
+money_transfer,N/A,N/A,money_transfer,N/A
+monument,monument,N/A,N/A,N/A
+motel,N/A,N/A,motel,N/A
+motorcycle,N/A,N/A,motorcycle,N/A
+motorcycle_parking,N/A,N/A,motorcycle_parking,N/A
+motorcycle_repair,N/A,N/A,motorcycle_repair,N/A
+movie theater,movie theater,movie theater,N/A,N/A
+moving company,N/A,moving company,N/A,N/A
+moving target,moving target,N/A,N/A,N/A
+museum,museum,museum,museum,N/A
+music_school,N/A,N/A,music_school,N/A
+music_venue,N/A,N/A,music_venue,N/A
+musical_instrument,N/A,N/A,musical_instrument,N/A
+newsagent,N/A,N/A,newsagent,N/A
+newsstand,newsstand,N/A,N/A,N/A
+night club,night club,night club,N/A,N/A
+nightclub,N/A,N/A,nightclub,N/A
+no,N/A,N/A,no,N/A
+numismatics,N/A,N/A,numismatics,N/A
+nursing_home,N/A,N/A,nursing_home,N/A
+nutrition_supplements,N/A,N/A,nutrition_supplements,N/A
+nutritionist,nutritionist,N/A,N/A,N/A
+observatory,observatory,N/A,N/A,N/A
+optician,N/A,N/A,optician,N/A
+optometrist,optometrist,N/A,N/A,N/A
+organization,organization,N/A,N/A,N/A
+other food,N/A,other food,N/A,N/A
+other great outdoors,other great outdoors,N/A,N/A,N/A
+other healthcare professional,other healthcare professional,N/A,N/A,N/A
+outdoor_seating,N/A,N/A,outdoor_seating,N/A
+outlet store,outlet store,N/A,N/A,N/A
+outpost,N/A,N/A,outpost,N/A
+packaging supply store,packaging supply store,N/A,N/A,N/A
+palace,palace,N/A,N/A,N/A
+paper supplier,paper supplier,N/A,N/A,N/A
+parcel_locker,N/A,N/A,parcel_locker,N/A
+parking,parking,parking,parking,N/A
+parking_entrance,N/A,N/A,parking_entrance,N/A
+parking_exit,N/A,N/A,parking_exit,N/A
+parking_space,N/A,N/A,parking_space,N/A
+pasta,N/A,N/A,pasta,N/A
+pastry,N/A,N/A,pastry,N/A
+pawn shop,pawn shop,N/A,N/A,N/A
+pawnbroker,N/A,N/A,pawnbroker,N/A
+payment_centre,N/A,N/A,payment_centre,N/A
+payment_terminal,N/A,N/A,payment_terminal,N/A
+performing arts venue,performing arts venue,N/A,N/A,N/A
+perfume store,perfume store,N/A,N/A,N/A
+perfumery,N/A,N/A,perfumery,N/A
+personal trainer,personal trainer,N/A,N/A,N/A
+pet_food,N/A,N/A,pet_food,N/A
+pet_grooming,N/A,N/A,pet_grooming,N/A
+pharmacy,pharmacy,pharmacy,pharmacy,N/A
+photo,N/A,N/A,photo,N/A
+photo_booth,N/A,N/A,photo_booth,N/A
+photography service,photography service,N/A,N/A,N/A
+physician,physician,N/A,N/A,N/A
+physiotherapist,N/A,physiotherapist,N/A,N/A
+piano,N/A,N/A,piano,N/A
+picnic_site,N/A,N/A,picnic_site,N/A
+picnic_table,N/A,N/A,picnic_table,N/A
+pier,pier,N/A,N/A,N/A
+piste,N/A,N/A,piste,N/A
+pitch,N/A,N/A,pitch,N/A
+place_of_worship,N/A,N/A,place_of_worship,N/A
+planetarium,planetarium,N/A,planetarium,N/A
+plastics supplier,plastics supplier,N/A,N/A,N/A
+platform,platform,N/A,N/A,N/A
+playground,N/A,N/A,playground,N/A
+playhouse,N/A,N/A,playhouse,N/A
+police,N/A,police,police,N/A
+polling place,polling place,N/A,N/A,N/A
+pool hall,pool hall,N/A,N/A,N/A
+pop-up store,pop-up store,N/A,N/A,N/A
+post_box,N/A,N/A,post_box,N/A
+post_office,N/A,N/A,post_office,N/A
+power plant,power plant,N/A,N/A,N/A
+power_tools,N/A,N/A,power_tools,N/A
+prep_school,N/A,N/A,prep_school,N/A
+print store,print store,N/A,N/A,N/A
+printer_ink,N/A,N/A,printer_ink,N/A
+printing,N/A,N/A,printing,N/A
+prison,prison,N/A,prison,N/A
+product_pickup,N/A,N/A,product_pickup,N/A
+psychic and astrologer,psychic and astrologer,N/A,N/A,N/A
+public and social service,public and social service,N/A,N/A,N/A
+public bathroom,public bathroom,N/A,N/A,N/A
+public_bookcase,N/A,N/A,public_bookcase,N/A
+public_hall,N/A,N/A,public_hall,N/A
+publisher,publisher,N/A,N/A,N/A
+radiotechnics,N/A,N/A,radiotechnics,N/A
+rage_room,N/A,N/A,rage_room,N/A
+real estate agency,N/A,real estate agency,N/A,N/A
+real estate service,real estate service,N/A,N/A,N/A
+reception,N/A,N/A,reception,N/A
+reception_desk,N/A,N/A,reception_desk,N/A
+record store,record store,N/A,N/A,N/A
+recreation center,recreation center,N/A,N/A,N/A
+red_light_district,N/A,N/A,red_light_district,N/A
+rehabilitation center,rehabilitation center,N/A,N/A,N/A
+rehearsal_studio,N/A,N/A,rehearsal_studio,N/A
+religion,N/A,N/A,religion,N/A
+religious centers,N/A,religious centers,N/A,N/A
+research station,research station,N/A,N/A,N/A
+residential building,residential building,N/A,N/A,N/A
+rest area,rest area,N/A,N/A,N/A
+restaurant,restaurant,restaurant,restaurant,N/A
+retirement home,retirement home,N/A,N/A,N/A
+ritual_bath,N/A,N/A,ritual_bath,N/A
+river,river,N/A,N/A,N/A
+road,road,N/A,N/A,N/A
+rock climbing spot,rock climbing spot,N/A,N/A,N/A
+roof deck,roof deck,N/A,N/A,N/A
+rope,N/A,N/A,rope,N/A
+rugby,rugby,N/A,N/A,N/A
+safety_equipment,N/A,N/A,safety_equipment,N/A
+salsa club,salsa club,N/A,N/A,N/A
+sanitary_dump_station,N/A,N/A,sanitary_dump_station,N/A
+sauna,sauna,N/A,sauna,N/A
+scenic lookout,scenic lookout,N/A,N/A,N/A
+school,N/A,school,school,N/A
+scientific equipment supplier,scientific equipment supplier,N/A,N/A,N/A
+scooter,N/A,N/A,scooter,N/A
+scuba_diving,N/A,N/A,scuba_diving,N/A
+seafood,N/A,N/A,seafood,N/A
+second_hand,N/A,N/A,second_hand,N/A
+security_booth,N/A,N/A,security_booth,N/A
+segway,N/A,N/A,segway,N/A
+sewing,N/A,N/A,sewing,N/A
+shoe store,N/A,shoe store,N/A,N/A
+shoe_repair,N/A,N/A,shoe_repair,N/A
+shoes,N/A,N/A,shoes,N/A
+shooting_ground,N/A,N/A,shooting_ground,N/A
+shower,N/A,N/A,shower,N/A
+skating,skating,N/A,N/A,N/A
+ski,N/A,N/A,ski,N/A
+ski_school,N/A,N/A,ski_school,N/A
+skydiving center,skydiving center,N/A,N/A,N/A
+slipway,N/A,N/A,slipway,N/A
+smoke shop,smoke shop,N/A,N/A,N/A
+smoking_area,N/A,N/A,smoking_area,N/A
+smoothie shop,smoothie shop,N/A,N/A,N/A
+snack place,snack place,N/A,N/A,N/A
+soccer,soccer,N/A,N/A,N/A
+social club,social club,N/A,N/A,N/A
+social_facility,N/A,N/A,social_facility,N/A
+soda,N/A,N/A,soda,N/A
+souvenir store,souvenir store,N/A,N/A,N/A
+specialized;hangers;shop_equipments;shop_fittings;commercial_supplies,N/A,N/A,specialized;hangers;shop_equipments;shop_fittings;commercial_supplies,N/A
+speed_display,N/A,N/A,speed_display,N/A
+spices,N/A,N/A,spices,N/A
+spiritual center,spiritual center,N/A,N/A,N/A
+sports_centre,N/A,N/A,sports_centre,N/A
+sports_hall,N/A,N/A,sports_hall,N/A
+stadium,stadium,stadium,N/A,N/A
+stamps,N/A,N/A,stamps,N/A
+star_gazing,N/A,N/A,star_gazing,N/A
+states and municipalities,states and municipalities,N/A,N/A,N/A
+storage_rental,N/A,N/A,storage_rental,N/A
+strip club,strip club,N/A,N/A,N/A
+stripclub,N/A,N/A,stripclub,N/A
+structure,structure,N/A,N/A,N/A
+summer camp,summer camp,N/A,N/A,N/A
+supplement store,supplement store,N/A,N/A,N/A
+swimming_pool,N/A,N/A,swimming_pool,N/A
+tactical_games,N/A,N/A,tactical_games,N/A
+tailor,tailor,N/A,tailor,N/A
+tanning_salon,N/A,N/A,tanning_salon,N/A
+tattoo,N/A,N/A,tattoo,N/A
+tattooing_tools,N/A,N/A,tattooing_tools,N/A
+taxi,N/A,N/A,taxi,N/A
+technology business,technology business,N/A,N/A,N/A
+telephone,N/A,N/A,telephone,N/A
+telescopes,N/A,N/A,telescopes,N/A
+textiles store,textiles store,N/A,N/A,N/A
+theatre,N/A,N/A,theatre,N/A
+theme_park,N/A,N/A,theme_park,N/A
+ticket_validator,N/A,N/A,ticket_validator,N/A
+tiles,N/A,N/A,tiles,N/A
+toilets,N/A,N/A,toilets,N/A
+toll booth,toll booth,N/A,N/A,N/A
+tool_hire,N/A,N/A,tool_hire,N/A
+toursim,N/A,toursim,N/A,N/A
+town hall,town hall,N/A,N/A,N/A
+townhall,N/A,N/A,townhall,N/A
+toy store,toy store,N/A,N/A,N/A
+trade_school,N/A,N/A,trade_school,N/A
+traffic_park,N/A,N/A,traffic_park,N/A
+training,N/A,N/A,training,N/A
+transport hub,transport hub,N/A,N/A,N/A
+travel agency,travel agency,travel agency,N/A,N/A
+travel and transportation,travel and transportation,N/A,N/A,N/A
+travel lounge,travel lounge,N/A,N/A,N/A
+travel_agency,N/A,N/A,travel_agency,N/A
+tree,tree,N/A,N/A,N/A
+trolley_bay,N/A,N/A,trolley_bay,N/A
+trophy,N/A,N/A,trophy,N/A
+truck_repair,N/A,N/A,truck_repair,N/A
+tunnel,tunnel,N/A,N/A,N/A
+tv station,tv station,N/A,N/A,N/A
+tyres,N/A,N/A,tyres,N/A
+university,N/A,university,university,N/A
+urgent care center,urgent care center,N/A,N/A,N/A
+utility company,utility company,N/A,N/A,N/A
+vacant,N/A,N/A,vacant,N/A
+vacuum_cleaner,N/A,N/A,vacuum_cleaner,N/A
+vape store,vape store,N/A,N/A,N/A
+variety_store,N/A,N/A,variety_store,N/A
+vehicle_inspection,N/A,N/A,vehicle_inspection,N/A
+veterinarian,veterinarian,N/A,N/A,N/A
+veterinary_pharmacy,N/A,N/A,veterinary_pharmacy,N/A
+video_games,N/A,N/A,video_games,N/A
+viewpoint,N/A,N/A,viewpoint,N/A
+vineyard,vineyard,N/A,N/A,N/A
+vintage and thrift store,vintage and thrift store,N/A,N/A,N/A
+volcano,volcano,N/A,N/A,N/A
+volleyball court,volleyball court,N/A,N/A,N/A
+waste management service,waste management service,N/A,N/A,N/A
+waste_disposal,N/A,N/A,waste_disposal,N/A
+watches,N/A,N/A,watches,N/A
+water_park,N/A,N/A,water_park,N/A
+water_point,N/A,N/A,water_point,N/A
+water_sports,N/A,N/A,water_sports,N/A
+waterfall,waterfall,N/A,N/A,N/A
+waterfront,waterfront,N/A,N/A,N/A
+watering_place,N/A,N/A,watering_place,N/A
+weapons,N/A,N/A,weapons,N/A
+webshop_delivery,N/A,N/A,webshop_delivery,N/A
+wedding hall,wedding hall,N/A,N/A,N/A
+weighbridge,N/A,N/A,weighbridge,N/A
+weight loss center,weight loss center,N/A,N/A,N/A
+well,well,N/A,N/A,N/A
+wigs,N/A,N/A,wigs,N/A
+wind_tunnel,N/A,N/A,wind_tunnel,N/A
+window_blind,N/A,N/A,window_blind,N/A
+window_construction,N/A,N/A,window_construction,N/A
+windows,N/A,N/A,windows,N/A
+wine,N/A,N/A,wine,N/A
+winery,winery,N/A,N/A,N/A
+workshop,N/A,N/A,workshop,N/A
+yes,N/A,N/A,yes,N/A
+zoo,zoo,zoo,N/A,N/A

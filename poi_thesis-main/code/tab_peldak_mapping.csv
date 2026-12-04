@@ -1,0 +1,20 @@
+Referencia Kategória (Cél),Foursquare,Google,OSM,Hasonlósági Pontszám
+restaurant,restaurant,restaurant,restaurant,N/A
+pharmacy,pharmacy,pharmacy,pharmacy,N/A
+museum,museum,museum,museum,N/A
+bakery,bakery,bakery,bakery,N/A
+library,library,library,library,N/A
+cafe,"cafe, coffee, and tea house | gaming cafe | internet cafe | vr cafe",cafe,cafe | coffee | tea,100.00
+bar,bar | juice bar,bar,bar,100.00
+mall,shopping mall,shopping mall,mall,100.00
+grocery,N/A,grocery or supermarket,grocery | supermarket,100.00
+bus station,N/A,bus station,bus_station,91.00
+doctor,N/A,doctor,doctors,92.00
+movie theater,movie theater,movie theater,N/A,N/A
+cemetery,cemetery,cemetery,N/A,N/A
+stadium,stadium,stadium,N/A,N/A
+botanical garden,botanical garden | garden | garden center | sculpture garden,N/A,garden,100.00
+leather,leather goods store | leather supplier,N/A,leather,100.00
+bike rental,bike rental | boat launch | boat or ferry | boat rental | cable car | computer repair service | rental service | repair service | shoe repair service,car dealer | car rental | car repair | car wash,boat | boat_rental | car | car_rental | car_repair | car_wash | computer | mobility_scooter;repair | rental | repair,97.76
+construction,construction | construction supplies store | pet service | pet supplies store,construction contractor | pet store or service,pet,98.29
+copyshop,laundry service,laundry,copyshop | laundry | laundry;copyshop,100.00

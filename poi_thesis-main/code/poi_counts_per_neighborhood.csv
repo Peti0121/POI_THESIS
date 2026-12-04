@@ -1,0 +1,208 @@
+﻿#,NAME,FSQ,OSM,Google,Összesen
+1,Terézváros,6024,1900,2886,10810
+2,Erzsébetváros,5177,2009,2689,9875
+3,Kelenföld,3220,4114,2159,9493
+4,Angyalföld,3686,2007,2473,8166
+5,Lipótváros,3574,1456,1841,6871
+6,Belváros,3064,1633,1612,6309
+7,Újlipótváros,2819,1330,2007,6156
+8,Középső-Ferencváros,2674,1136,1692,5502
+9,Lágymányos,2134,1958,1070,5162
+10,Alsórákos,1829,1108,1508,4445
+11,Országút,2021,913,1464,4398
+12,Krisztinaváros,1924,1156,1259,4339
+13,Víziváros,1881,1028,1259,4168
+14,Óbuda,1668,1160,1200,4028
+15,Rákospalota,1349,743,1669,3761
+16,Palotanegyed,1824,861,865,3550
+17,Kispest,1417,515,1538,3470
+18,Belső-Ferencváros,1668,685,708,3061
+19,Újlak,1306,549,765,2620
+20,Németvölgy,1251,548,774,2573
+21,Szentimreváros,960,946,646,2552
+22,Budafok,722,783,709,2214
+23,Vizafogó,886,690,607,2183
+24,Istvánmező,913,328,536,1777
+25,Erzsébetfalva,650,295,817,1762
+26,Óhegy,652,406,662,1720
+27,Albertfalva,504,770,427,1701
+28,Corvin negyed,832,375,480,1687
+29,Rákosszentmihály,603,244,791,1638
+30,Városliget,463,1061,106,1630
+31,Újpesti lakótelep,593,448,577,1618
+32,Újpalota,538,533,544,1615
+33,Rákoskeresztúr,587,330,697,1614
+34,Soroksár,627,306,679,1612
+35,Békásmegyer,528,481,579,1588
+36,Óbuda hegyvidéke,699,408,470,1577
+37,Kaszásdűlő,718,279,565,1562
+38,Gazdagrét,346,887,276,1509
+39,Herminamező,638,394,452,1484
+40,Törökőr,636,339,497,1472
+41,Felsőrákos,691,182,505,1378
+42,Külső-Ferencváros,634,170,550,1354
+43,Káposztásmegyer,396,383,465,1244
+44,Csillaghegy,509,254,467,1230
+45,Mátyásföld,471,215,509,1195
+46,Sasad,354,507,321,1182
+47,Csarnok negyed,510,296,351,1157
+48,Budatétény,487,283,381,1151
+49,Sashalom,451,163,515,1129
+50,Kerepesdűlő,571,303,250,1124
+51,Rómaifürdő,426,324,373,1123
+52,Újpest városközpont,455,226,422,1103
+53,Őrmező,226,596,215,1037
+54,Károlyi városrész,414,111,455,980
+55,Vár,356,405,210,971
+56,Gellérthegy,319,426,219,964
+57,Népszínház negyed,357,303,303,963
+58,Ligettelek,472,165,278,915
+59,Pasarét,392,230,291,913
+60,Aquincum,396,286,224,906
+61,Rákosfalva,374,224,247,845
+62,Gyárdűlő,328,88,422,838
+63,József Attila-lakótelep,302,289,241,832
+64,Nagytétény,255,255,293,803
+65,Felhévíz,343,220,226,789
+66,Újhegy,262,162,325,749
+67,Csepel-Belváros,284,133,309,726
+68,Csepel-Gyártelep,300,77,339,716
+69,Törökvész,352,124,239,715
+70,Rákoshegy,225,224,255,704
+71,Ferihegy,490,120,87,697
+72,Rákoscsaba,238,105,349,692
+73,Cinkota,213,177,287,677
+74,Margitsziget,203,368,93,664
+75,Nagyzugló,257,177,219,653
+76,Vérhalom,286,162,191,639
+77,Tisztviselőtelep,251,124,249,624
+78,Tabán,209,273,119,601
+79,Rózsadomb,259,157,183,599
+80,Gubacsipuszta,227,133,237,597
+81,Újpest kertváros,223,110,246,579
+82,Wekerletelep,198,183,179,560
+83,Bókaytelep,180,110,269,559
+84,Orczy negyed,218,157,173,548
+85,Újpéteritelep,176,103,247,526
+86,Losonci negyed,214,131,180,525
+87,Kiszugló,231,87,201,519
+88,Óbudai-sziget,429,53,22,504
+89,Csepel-Királyerdő,170,95,233,498
+90,Gloriett telep,215,40,224,479
+91,Csepel-Csillagtelep,148,113,211,472
+92,Magdolna negyed,190,112,170,472
+93,Zöldmál,200,118,154,472
+94,Pestújhely,151,96,211,458
+95,Rákoskert,137,93,191,421
+96,Orbánhegy,194,94,127,415
+97,Ganz negyed,131,50,227,408
+98,Miklóstelep,173,61,171,405
+99,Hárshegy,52,295,54,401
+100,Svábhegy,124,193,83,400
+101,Kútvölgy,132,123,140,395
+102,Lakatos-lakótelep,122,128,145,395
+103,Százados negyed,183,63,149,395
+104,Pacsirtatelep,146,58,184,388
+105,Virányos,175,79,133,387
+106,Rákosliget,149,59,178,386
+107,Laposdűlő,161,109,105,375
+108,Árpádföld,146,50,179,375
+109,Megyer kertváros,125,111,137,373
+110,Hűvösvölgy,125,162,80,367
+111,Szent Imre kertváros,129,26,206,361
+112,Északi kertváros,112,105,138,355
+113,Kőérberek,101,169,78,348
+114,Sashegy,120,117,100,337
+115,Széphalom,108,132,96,336
+116,Téglagyárdűlő,154,18,153,325
+117,Budakeszierdő,24,266,34,324
+118,Kissvábhegy,121,94,103,318
+119,Rákoscsaba-Újtelep,111,56,148,315
+120,Csepel-Kertváros,79,87,144,310
+121,Csepel-Erdősor,60,155,95,310
+122,Istenhegy,144,57,103,304
+123,Dél-Újpest,129,48,126,303
+124,Kurucles,148,58,96,302
+125,Csepel-Szabótelep,136,28,138,302
+126,Szemeretelep,83,55,146,284
+127,Kelenvölgy,98,119,67,284
+128,Erzsébettelep,106,46,110,262
+129,Népliget,107,94,60,261
+130,Infopark,145,76,33,254
+131,Liptáktelep,96,37,121,254
+132,Havanna-lakótelep,86,32,129,247
+133,Lónyaytelep,90,30,108,228
+134,Máriaremete,99,62,66,227
+135,Soroksár-Újtelep,74,33,109,216
+136,Ganzkertváros,78,22,103,203
+137,Szemlőhegy,88,65,48,201
+138,Akadémiaújtelep,80,18,102,200
+139,Kőbánya-Kertváros,88,20,85,193
+140,Örsöd,62,39,88,189
+141,Baross Gábor-telep,46,79,61,186
+142,Göncz Árpád városközpont,89,61,36,186
+143,Széchenyihegy,57,58,70,185
+144,Pesthidegkút-Ófalu,66,65,49,180
+145,Gubacs,93,27,56,176
+146,Remetekertváros,75,33,67,175
+147,Kúttó,84,16,73,173
+148,Ganztelep,51,22,98,171
+149,Nyék,25,107,35,167
+150,Mártonhegy,76,23,65,164
+151,Kossuth Ferenc-telep,52,26,85,163
+152,Nádorkert,42,93,24,159
+153,Csepel-Szigetcsúcs,74,11,70,155
+154,Csepel-Rózsadomb,48,32,74,154
+155,Adyliget,22,95,33,150
+156,Erzsébettelek,62,33,55,150
+157,Szépvölgy,25,103,21,149
+158,Csepel-Erdőalja,45,42,60,147
+159,Hosszúrét,44,64,36,144
+160,Jánoshegy,23,104,15,142
+161,Csepel-Háros,35,34,71,140
+162,Zugliget,60,48,31,139
+163,Rendessytelep,51,19,65,135
+164,Csillebérc,59,42,34,135
+165,Rézmál,57,37,40,134
+166,Szépilona,59,26,48,133
+167,Farkasvölgy,50,41,35,126
+168,Budaliget,57,21,47,125
+169,Hársakalja,52,31,40,123
+170,Belsőmajor,48,19,54,121
+171,Lipótmező,59,31,26,116
+172,Mocsárosdűlő,46,32,37,115
+173,Keresztúridűlő,22,50,36,108
+174,Kossuthfalva,43,17,45,105
+175,Krepuska Géza-telep,41,18,39,98
+176,Kővár,27,47,24,98
+177,Madárdomb,53,3,42,98
+178,Népsziget,32,34,26,92
+179,Pálvölgy,41,17,34,92
+180,Péterhegy,29,29,32,90
+181,Csatárka,42,16,32,90
+182,Hármashatárhegy,20,47,21,88
+183,Halmierdő,19,50,18,87
+184,Aranyhegy-Ürömhegy-Péterhegy,31,18,38,87
+185,Szabótelep,31,4,47,82
+186,Farkasrét,13,43,21,77
+187,Magasút,27,27,20,74
+188,Madárhegy,24,25,20,69
+189,Csepel-Királymajor,22,10,37,69
+190,Szent Lőrinc-lakótelep,28,2,35,65
+191,Csepel-Ófalu,17,14,31,62
+192,Pösingermajor,9,37,15,61
+193,Erdőskert,19,26,16,61
+194,Bélatelep,14,14,24,52
+195,Gercse,8,19,10,37
+196,Régiakadémiatelep,15,6,13,34
+197,Erzsébetliget,10,8,10,28
+198,Csúcshegy,11,6,9,26
+199,Dobogó,9,9,7,25
+200,Petneházyrét,13,3,5,21
+201,Spanyolrét,5,7,9,21
+202,Kamaraerdő,0,17,3,20
+203,Millenniumtelep,5,0,13,18
+204,Solymárvölgy,9,4,4,17
+205,Székesdűlő,3,8,0,11
+206,Almáskert,3,0,7,10
+207,Harsánylejtő,5,2,2,9
